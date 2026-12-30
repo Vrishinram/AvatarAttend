@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D1F,50:1E3A8A,100:06B6D4&height=210&section=header&text=AvatarAttend&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Autonomous%20AI%20Digital%20Twin%20for%20Real-Time%20Online%20Meetings&descAlignY=58&descSize=16" width="100%" alt="AvatarAttend Banner"/>
+<img src="docs/banner.svg" width="100%" alt="AvatarAttend Banner"/>
 
 <p>
   <strong>An autonomous AI digital twin that joins Google Meet, Zoom &amp; Teams as a lip-synced talking-head participant — listening via Deepgram, reasoning via Gemini/OpenAI with RAG, and speaking in your cloned voice with ~1.15s end-to-end latency.</strong>
@@ -165,6 +165,6 @@ AvatarAttend/
   <a href="https://portfolio-vrishinrams-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D1F,50:1E3A8A,100:06B6D4&height=90&section=footer" width="100%" alt="Footer Wave"/>
+<img src="docs/footer.svg" width="100%" alt="Footer Wave"/>
 
 </div>
